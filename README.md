@@ -23,5 +23,5 @@ I'm interested in artificial intelligence, data science, and software developmen
 | Project | Tech Stack | Description |
 |---|---|---|
 | 📚 [Kitapix](https://github.com/hilal-saman/Kitapix) | Python, Apriori, ASP.NET Core, FastAPI, SQL Server | AI-powered e-commerce platform with a product recommendation system. |
-| 🦴 [AI Bone Fracture Detection](https://github.com/hilal-saman/AI-Bone-Fracture-Detection) | Python, YOLOv8, PyTorch, Flask | Deep learning-based bone fracture detection on medical images. |
+| 🦴 [AI Bone Fracture Detection](https://github.com/hilal-saman/AI-Bone-Fracture-Detection) | Python, YOLOv8s, PyTorch, Flask | Deep learning-based bone fracture detection on medical images. |
 | 🤖 [Multi-Model AI Chatbot](https://github.com/hilal-saman/Multi-Model-AI-Chatbot) | C#, ASP.NET Core, Gemini, Groq | Multi-model AI chatbot supporting text and image inputs. |
